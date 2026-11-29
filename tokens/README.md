@@ -1,27 +1,28 @@
 # Fleet token meter
 
-How many LLM tokens the Palo Alto AI Lab fleet has burned. Counted from harness logs, no estimates. Updated weekly. Last run 2026-11-22 05:30 UTC.
+How many LLM tokens the Palo Alto AI Lab fleet has burned. Counted from harness logs, no estimates. Updated weekly. Last run 2026-11-29 05:30 UTC.
 
 Live page: https://palo-alto.ai/tokens/ and https://tonydzi.github.io/tokens/. Data: [tokens.json](tokens.json), [history.json](history.json).
 
 | Vendor | Total | Input | Cache read | Cache write | Output |
 |---|---:|---:|---:|---:|---:|
-| Claude (Claude Code, whole fleet) | 112.92 B | 10.8 M | 107.53 B | 4.98 B | 401.7 M |
+| Claude (Claude Code, whole fleet) | 124.12 B | 11.5 M | 118.15 B | 5.51 B | 441.4 M |
 | Claude (older daily ledger, totals only) | 17.34 B | 0 | 0 | 0 | 0 |
-| OpenAI Codex CLI (hub) | 4.90 B | 192.9 M | 4.70 B | 0 | 13.2 M |
-| OpenRouter: GLM, Mistral (hub) | 44.4 M | 30.9 M | 0 | 0 | 13.5 M |
-| **All** | **135.21 B** | | | | |
+| OpenAI Codex CLI (hub) | 5.85 B | 180.5 M | 5.66 B | 0 | 13.2 M |
+| OpenRouter: GLM, Mistral (hub) | 51.3 M | 35.6 M | 0 | 0 | 15.7 M |
+| **All** | **147.36 B** | | | | |
 
 ## By week
 
 | Week | Claude | Codex | OpenRouter | Total |
 |---|---:|---:|---:|---:|
-| 2026-W47 (2026-11-16) | 12.99 B | 1.37 B | 4.2 M | 14.37 B |
-| 2026-W46 (2026-11-09) | 12.36 B | 657.9 M | 5.3 M | 13.02 B |
-| 2026-W45 (2026-11-02) | 13.92 B | 364.9 M | 958.5 k | 14.29 B |
-| 2026-W44 (2026-10-26) | 12.73 B | 353.4 M | 4.7 M | 13.09 B |
-| 2026-W43 (2026-10-19) | 18.98 B | 227.6 M | 2.5 M | 19.21 B |
-| 2026-W42 (2026-10-12) | 8.03 B | 27.4 M | 4.6 M | 8.07 B |
+| 2026-W48 (2026-11-23) | 10.66 B | 2.41 B | 6.8 M | 13.08 B |
+| 2026-W47 (2026-11-16) | 13.52 B | 371.6 M | 4.2 M | 13.90 B |
+| 2026-W46 (2026-11-09) | 12.36 B | 421.5 M | 5.3 M | 12.78 B |
+| 2026-W45 (2026-11-02) | 13.92 B | 185.0 M | 958.5 k | 14.11 B |
+| 2026-W44 (2026-10-26) | 12.73 B | 393.1 M | 4.7 M | 13.13 B |
+| 2026-W43 (2026-10-19) | 18.98 B | 138.8 M | 2.5 M | 19.12 B |
+| 2026-W42 (2026-10-12) | 8.03 B | 28.6 M | 4.6 M | 8.07 B |
 | 2026-W41 (2026-10-05) | 19.78 B | 5.1 M | 4.4 M | 19.79 B |
 | 2026-W40 (2026-09-28) | 11.25 B | 8.2 M | 11.4 M | 11.26 B |
 | 2026-W39 (2026-09-21) | 2.89 B | 67.4 M | 6.4 M | 2.96 B |
