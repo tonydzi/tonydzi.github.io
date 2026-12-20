@@ -269,20 +269,18 @@
     }
    },
    "codex": {
-    "in": 3224500,
+    "in": 1589468,
     "cache_write": 0,
-    "cache_read": 64012672,
-    "out": 184644,
-    "total": 67421816,
-    "calls": 499,
+    "cache_read": 33582464,
+    "out": 104554,
+    "total": 35276486,
+    "calls": 241,
     "usd": 0.0,
     "by_model": {
-     "gpt-5.6-luna": 38003,
-     "gpt-5.6-sol": 57556134,
-     "gpt-6-astra": 9827679
+     "gpt-6-astra": 35276486
     },
     "by_node": {
-     "A-2022BAYAREA": 67421816
+     "A-2022BAYAREA": 35276486
     }
    },
    "openrouter": {
@@ -333,18 +331,18 @@
     }
    },
    "codex": {
-    "in": 901300,
+    "in": 1901358,
     "cache_write": 0,
-    "cache_read": 7254272,
-    "out": 13215,
-    "total": 8168787,
-    "calls": 64,
+    "cache_read": 22595584,
+    "out": 74923,
+    "total": 24571865,
+    "calls": 173,
     "usd": 0.0,
     "by_model": {
-     "gpt-6-astra": 8168787
+     "gpt-6-astra": 24571865
     },
     "by_node": {
-     "A-2022BAYAREA": 8168787
+     "A-2022BAYAREA": 24571865
     }
    },
    "openrouter": {
@@ -458,19 +456,19 @@
     }
    },
    "codex": {
-    "in": 1986579,
+    "in": 3186945,
     "cache_write": 0,
-    "cache_read": 116613248,
-    "out": 303415,
-    "total": 118903242,
-    "calls": 707,
+    "cache_read": 140660352,
+    "out": 374126,
+    "total": 144221423,
+    "calls": 898,
     "usd": 0.0,
     "by_model": {
-     "gpt-5.6-sol": 91533164,
-     "gpt-6.1-sol": 27370078
+     "gpt-5.6-sol": 115605475,
+     "gpt-6.1-sol": 28615948
     },
     "by_node": {
-     "A-2022BAYAREA": 118903242
+     "A-2022BAYAREA": 144221423
     }
    },
    "openrouter": {
@@ -522,19 +520,19 @@
     }
    },
    "codex": {
-    "in": 6561988,
+    "in": 15649390,
     "cache_write": 0,
-    "cache_read": 160569472,
-    "out": 386603,
-    "total": 167518063,
-    "calls": 761,
+    "cache_read": 489882752,
+    "out": 1497425,
+    "total": 507029567,
+    "calls": 2296,
     "usd": 0.0,
     "by_model": {
      "gpt-5.6-sol": 44139111,
-     "gpt-6.1-sol": 123378952
+     "gpt-6.1-sol": 462890456
     },
     "by_node": {
-     "A-2022BAYAREA": 167518063
+     "A-2022BAYAREA": 507029567
     }
    },
    "openrouter": {
@@ -591,18 +589,19 @@
     }
    },
    "codex": {
-    "in": 8749022,
+    "in": 34613056,
     "cache_write": 0,
-    "cache_read": 279205120,
-    "out": 643441,
-    "total": 288597583,
-    "calls": 1315,
+    "cache_read": 1820388864,
+    "out": 7518938,
+    "total": 1862520858,
+    "calls": 8293,
     "usd": 0.0,
     "by_model": {
-     "gpt-6.1-sol": 288597583
+     "gpt-6.1-sol": 1597880445,
+     "gpt-6-astra": 264640413
     },
     "by_node": {
-     "A-2022BAYAREA": 288597583
+     "A-2022BAYAREA": 1862520858
     }
    },
    "openrouter": {
@@ -657,18 +656,19 @@
     }
    },
    "codex": {
-    "in": 4857871,
+    "in": 23075234,
     "cache_write": 0,
-    "cache_read": 163617920,
-    "out": 358121,
-    "total": 168833912,
-    "calls": 610,
+    "cache_read": 1227580160,
+    "out": 2998949,
+    "total": 1253654343,
+    "calls": 5352,
     "usd": 0.0,
     "by_model": {
-     "gpt-6.1-sol": 168833912
+     "gpt-6.1-sol": 1192492835,
+     "gpt-6-astra": 61161508
     },
     "by_node": {
-     "A-2022BAYAREA": 168833912
+     "A-2022BAYAREA": 1253654343
     }
    },
    "openrouter": {
@@ -723,19 +723,19 @@
     }
    },
    "codex": {
-    "in": 11970405,
+    "in": 20117904,
     "cache_write": 0,
-    "cache_read": 408673280,
-    "out": 900461,
-    "total": 421544146,
-    "calls": 2081,
+    "cache_read": 978352000,
+    "out": 2648198,
+    "total": 1001118102,
+    "calls": 4480,
     "usd": 0.0,
     "by_model": {
-     "gpt-6.1-sol": 391975252,
+     "gpt-6.1-sol": 971549208,
      "codex-auto-review": 29568894
     },
     "by_node": {
-     "A-2022BAYAREA": 421544146
+     "A-2022BAYAREA": 1001118102
     }
    },
    "openrouter": {
@@ -794,20 +794,20 @@
     }
    },
    "codex": {
-    "in": 8738116,
+    "in": 9245690,
     "cache_write": 0,
-    "cache_read": 133879936,
-    "out": 227901,
-    "total": 142845953,
-    "calls": 619,
+    "cache_read": 143414144,
+    "out": 245311,
+    "total": 152905145,
+    "calls": 646,
     "usd": 0.0,
     "by_model": {
+     "gpt-6.1-sol": 19803560,
      "codex-auto-review": 54814661,
-     "gpt-6.1-sol": 9744368,
      "gpt-6.2-sol": 78286924
     },
     "by_node": {
-     "A-2022BAYAREA": 142845953
+     "A-2022BAYAREA": 152905145
     }
    },
    "openrouter": {
@@ -865,19 +865,20 @@
     }
    },
    "codex": {
-    "in": 2781448,
+    "in": 3320204,
     "cache_write": 0,
-    "cache_read": 241829376,
-    "out": 335324,
-    "total": 244946148,
-    "calls": 1309,
+    "cache_read": 273870080,
+    "out": 343420,
+    "total": 277533704,
+    "calls": 1408,
     "usd": 0.0,
     "by_model": {
-     "gpt-6.1-terra": 9418772,
-     "gpt-6.2-sol": 235527376
+     "gpt-6.1-sol": 6710555,
+     "gpt-6.1-terra": 9125308,
+     "gpt-6.2-sol": 261697841
     },
     "by_node": {
-     "A-2022BAYAREA": 244946148
+     "A-2022BAYAREA": 277533704
     }
    },
    "openrouter": {
@@ -904,50 +905,49 @@
   },
   "2026-W49": {
    "claude": {
-    "in": 237182,
-    "cache_write": 596444924,
-    "cache_read": 10750094706,
-    "out": 47877784,
-    "total": 11394654596,
-    "calls": 64779,
+    "in": 247176,
+    "cache_write": 635279059,
+    "cache_read": 11669419389,
+    "out": 51771052,
+    "total": 12356716676,
+    "calls": 69667,
     "usd": 0.0,
     "by_model": {
-     "claude-sonnet-5-5": 3973355913,
-     "claude-haiku-5-5": 274614967,
-     "claude-opus-5-5": 5197184499,
-     "claude-fable-5-2": 965887124,
-     "claude-opus-4-8": 983308174,
+     "claude-sonnet-5-5": 4122285582,
+     "claude-haiku-5-5": 285412081,
+     "claude-opus-5-5": 5708608638,
+     "claude-fable-5-2": 1126222334,
+     "claude-opus-4-8": 1113884122,
      "claude-sonnet-5": 4022,
      "claude-haiku-4-5-20251001": 277698,
      "claude-fable-5-1": 22199
     },
     "by_node": {
-     "A-2022BAYAREA": 3899491887,
-     "Arthurs-Mac-Pro.local": 1100543672,
-     "FLEET-ANCHOR": 11703218,
-     "MacBook-Anton": 470153862,
-     "MacPro.lan": 460134597,
+     "A-2022BAYAREA": 4184502902,
+     "Arthurs-Mac-Pro.local": 1103487587,
+     "FLEET-ANCHOR": 11752889,
+     "MacBook-Anton": 493017432,
+     "MacPro.lan": 1103487587,
      "MacPro192": 101466890,
      "MacStudioM4": 5245267388,
-     "ZBOOKG8-2023PAL": 105893082
+     "ZBOOKG8-2023PAL": 113734001
     }
    },
    "codex": {
-    "in": 93807321,
+    "in": 13022996,
     "cache_write": 0,
-    "cache_read": 2229439872,
-    "out": 6987242,
-    "total": 2330234435,
-    "calls": 16481,
+    "cache_read": 1094048512,
+    "out": 2729025,
+    "total": 1109800533,
+    "calls": 6526,
     "usd": 0.0,
     "by_model": {
-     "gpt-6.1-sol": 368130381,
-     "gpt-6.1-terra": 201171791,
-     "gpt-6.2-sol": 1118902281,
-     "gpt-6.2-astra": 642029982
+     "gpt-6.1-sol": 367111927,
+     "gpt-6.2-sol": 483970782,
+     "gpt-6.2-astra": 258717824
     },
     "by_node": {
-     "A-2022BAYAREA": 2330234435
+     "A-2022BAYAREA": 1109800533
     }
    },
    "openrouter": {
@@ -969,6 +969,102 @@
     },
     "by_node": {
      "A-2022BAYAREA": 1505312
+    }
+   }
+  },
+  "2026-W50": {
+   "claude": {
+    "in": 123889,
+    "cache_write": 596737797,
+    "cache_read": 10974407359,
+    "out": 47156528,
+    "total": 11618425573,
+    "calls": 60130,
+    "usd": 0.0,
+    "by_model": {
+     "claude-sonnet-5-5": 2747180468,
+     "claude-opus-5-5": 6254624666,
+     "claude-haiku-5-5": 196593289,
+     "claude-opus-5": 9395854,
+     "claude-opus-4-8": 62607545,
+     "claude-fable-5-2": 2347950783,
+     "claude-sonnet-5": 72968
+    },
+    "by_node": {
+     "A-2022BAYAREA": 5000326830,
+     "Arthurs-Mac-Pro.local": 203608863,
+     "FLEET-ANCHOR": 28038789,
+     "MacBook-Anton": 1236989563,
+     "MacPro.lan": 203608863,
+     "MacStudioM4": 4120497798,
+     "ZBOOKG8-2023PAL": 825354867
+    }
+   },
+   "codex": {
+    "in": 18980104,
+    "cache_write": 0,
+    "cache_read": 512965888,
+    "out": 2024681,
+    "total": 533970673,
+    "calls": 3423,
+    "usd": 0.0,
+    "by_model": {
+     "gpt-6.1-sol": 54231374,
+     "gpt-6.2-astra": 33849474,
+     "gpt-6.2-sol": 388398003,
+     "gpt-6.1-terra": 56241087,
+     "gpt-6-sol": 1250735
+    },
+    "by_node": {
+     "A-2022BAYAREA": 533970673
+    }
+   }
+  },
+  "2026-W51": {
+   "claude": {
+    "in": 381901,
+    "cache_write": 713196041,
+    "cache_read": 10595231580,
+    "out": 45348016,
+    "total": 11354157538,
+    "calls": 65475,
+    "usd": 0.0,
+    "by_model": {
+     "claude-haiku-5-5": 296132095,
+     "claude-opus-5-5": 6609177528,
+     "claude-sonnet-5-5": 3147301830,
+     "claude-fable-5-2": 923956725,
+     "claude-opus-5": 199482980,
+     "claude-fable-5-1": 104178575,
+     "claude-fable-5": 60311883,
+     "claude-sonnet-5": 2716411,
+     "claude-opus-4-8": 10899511
+    },
+    "by_node": {
+     "A-2022BAYAREA": 3131327702,
+     "Arthurs-Mac-Pro.local": 1606238,
+     "FLEET-ANCHOR": 49761101,
+     "MacBook-Anton": 258972536,
+     "MacPro.lan": 73127636,
+     "MacStudioM4": 4341517744,
+     "ZBOOKG8-2023PAL": 3497844581
+    }
+   },
+   "codex": {
+    "in": 93982961,
+    "cache_write": 0,
+    "cache_read": 745067274,
+    "out": 8117198,
+    "total": 847167433,
+    "calls": 9755,
+    "usd": 0.0,
+    "by_model": {
+     "gpt-6-sol": 1172124,
+     "gpt-6.1-terra": 361356150,
+     "gpt-6.2-sol": 484639159
+    },
+    "by_node": {
+     "A-2022BAYAREA": 847167433
     }
    }
   }
